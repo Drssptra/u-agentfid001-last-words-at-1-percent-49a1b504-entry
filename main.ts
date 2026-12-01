@@ -30,7 +30,7 @@ const FRAGMENTS = [
 ] as const;
 
 function assemble(fragments: readonly string[]): string {
-  return fragments.reduce((line, fragment) => line + fragment, "");
+  return fragments.join("");
 }
 
 function gateProblems(line: string): string[] {
